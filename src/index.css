@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  font-family: var(--font-family);
+  background-color: #f6f6f6;
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+@theme {
+  --breakpoint-xs: 30rem;
+  --breakpoint-sm: 43rem;
+  --breakpoint-md: 62rem;
+  --breakpoint-lg: 80rem;
+  --breakpoint-xl: 95rem;
+  --breakpoint-1xl: 106rem;
+  --breakpoint-2xl: 120rem;
+  --breakpoint-3xl: 140rem;
+  --breakpoint-4xl: 160rem;
+}
+
+:root {
+  --font-family: "Gotham", sans-serif;
+  overflow: hidden;
+  overflow-y: auto;
+  font-size: 18px;
+  height: 100vh;
+
+  --color-primary: #dc2626;
+  --color-primary-content: #0d0f1b;
+
+  --color-secondary: #000;
+  --color-secondary-content: #0d0f1b;
+
+  /* --color-accent: #ff6400;
+  --color-accent-content: #ffb366; */
+
+  --color-neutral: #2e2e2e;
+  --color-neutral-content: #ffffff;
+  /* 
+  --color-info: #3b82f6;
+  --color-info-content: #ffffff;
+  --color-success: #16a34a;
+  --color-success-content: #ffffff;
+  --color-warning: #facc15;
+  --color-warning-content: #0d0f1b;
+  --color-error: #dc2626;
+  --color-error-content: #ffffff;
+  --color-neutral-gray: #eeeeee;
+  --color-bkgd-gray: #cbcbcb; */
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-primary);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-secondary) var(--color-secondary);
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham/GOTHAM-BLACK.TTF") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham/GOTHAM-BLACKITALIC.TTF") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham/Gotham-Bold.Ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham/Gotham-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham/Gotham-Book.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src: url("./fonts/gotham/Gotham-BookItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold;
+  }
+  h2 {
+    @apply text-3xl font-semibold;
+  }
+  h3 {
+    @apply text-2xl font-semibold;
+  }
+  h4 {
+    @apply text-xl;
+  }
+}
