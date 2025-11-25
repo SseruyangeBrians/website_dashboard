@@ -1,7 +1,8 @@
+import HomePage from "./features/dashboard/components/reusablepages/reusablepages";
 function App() {
   return (
     <div>
-      <h1 class="text-primary">Welcome to website dashboard!</h1>
+      <HomePage />
     </div>
   );
 }
