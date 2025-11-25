@@ -108,7 +108,7 @@ const HomePage: Component = () => {
                   {item.id}
                 </div>
 
-                <div class="col-span-3 px-4 py-4 text-sm text-gray-900  border-gray-200">
+                <div class="col-span-3 px-4 py-4 text-sm text-gray-900  border-gray-200 ">
                   {item.name}
                 </div>
 
