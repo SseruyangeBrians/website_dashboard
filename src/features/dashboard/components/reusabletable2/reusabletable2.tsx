@@ -79,7 +79,7 @@ const TestimonialDashboard: Component = () => {
   return (
     <div class="min-h-screen bg-gray-50 p-6">
       <div class="max-w-7xl mx-auto">
-        <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+        <div class="bg-white  shadow-sm overflow-hidden">
           <div class="grid grid-cols-12 border-b border-gray-200">
             <div class="col-span-1 px-4 py-3 text-left text-sm font-bold italic text-gray-600"></div>
             <div class="col-span-2 px-4 py-3 text-left text-sm font-bold italic text-gray-600">
