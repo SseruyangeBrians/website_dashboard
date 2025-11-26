@@ -80,24 +80,24 @@ const TestimonialDashboard: Component = () => {
     <div class="min-h-screen bg-gray-50 p-6">
       <div class="max-w-7xl mx-auto">
         <div class="bg-white rounded-lg shadow-sm overflow-hidden">
-          <div class="grid grid-cols-12  border-b border-gray-200">
-            <div class="col-span-1 px-4 py-3 text-left text-sm font-medium text-gray-600"></div>
-            <div class="col-span-2 px-4 py-3 text-left text-sm font-medium text-gray-600">
+          <div class="grid grid-cols-12 border-b border-gray-200">
+            <div class="col-span-1 px-4 py-3 text-left text-sm font-bold italic text-gray-600"></div>
+            <div class="col-span-2 px-4 py-3 text-left text-sm font-bold italic text-gray-600">
               Testimonial Title
             </div>
-            <div class="col-span-2 px-4 py-3 text-left text-sm font-medium text-gray-600">
+            <div class="col-span-2 px-4 py-3 text-left text-sm font-bold italic text-gray-600">
               Description
             </div>
-            <div class="col-span-2 px-4 py-3 text-left text-sm font-medium text-gray-600">
+            <div class="col-span-2 px-4 py-3 text-left text-sm font-bold italic text-gray-600">
               Image URL
             </div>
-            <div class="col-span-2 px-4 py-3 text-left text-sm font-medium text-gray-600">
+            <div class="col-span-2 px-4 py-3 text-left text-sm font-bold italic text-gray-600">
               Personal Title
             </div>
-            <div class="col-span-2 px-4 py-3 text-left text-sm font-medium text-gray-600">
+            <div class="col-span-2 px-4 py-3 text-left text-sm font-bold italic text-gray-600">
               Name
             </div>
-            <div class="col-span-1 px-4 py-3 text-left text-sm font-medium text-gray-600"></div>
+            <div class="col-span-1 px-4 py-3 text-left text-sm font-bold italic text-gray-600"></div>
           </div>
 
           <div class="divide-y divide-gray-200">
