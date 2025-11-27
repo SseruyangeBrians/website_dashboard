@@ -32,7 +32,7 @@ body {
   font-size: 18px;
   height: 100vh;
 
-  --color-primary: #dc2626;
+  --color-primary: #FF393A;
   --color-primary-content: #0d0f1b;
 
   --color-secondary: #000;
@@ -43,6 +43,8 @@ body {
 
   --color-neutral: #2e2e2e;
   --color-neutral-content: #ffffff;
+  --color-secondary-bg: #F5F5F5;
+
   /* 
   --color-info: #3b82f6;
   --color-info-content: #ffffff;
