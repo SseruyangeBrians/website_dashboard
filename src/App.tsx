@@ -1,8 +1,18 @@
+import Layout from "./core/Layout";
+import {Router, Route} from "@solidjs/router";
+
 function App() {
   return (
-    <div>
-      <h1 class="text-primary">Welcome to website dashboard!</h1>
-    </div>
+  <Router root={Layout}>
+    <Route 
+      path="/" 
+      component={() => <div class="text-black">HOME PAGE</div>} 
+    />
+    <Route 
+      path="/about-us" 
+      component={() => <div>About Us page here</div>} 
+    />
+  </Router>
   );
 }
 
