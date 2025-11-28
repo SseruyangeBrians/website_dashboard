@@ -1,11 +1,18 @@
-import HomePage from "./features/dashboard/components/reusablepages/reusablepages";
-import TestimonialDashboard from "./features/dashboard/components/reusabletable2/reusabletable2";
+import Layout from "./core/Layout";
+import {Router, Route} from "@solidjs/router";
+
 function App() {
   return (
-    <div>
-      <TestimonialDashboard />
-      {/* <HomePage /> */}
-    </div>
+  <Router root={Layout}>
+    <Route 
+      path="/" 
+      component={() => <div class="text-black">HOME PAGE</div>} 
+    />
+    <Route 
+      path="/about-us" 
+      component={() => <div>About Us page here</div>} 
+    />
+  </Router>
   );
 }
 

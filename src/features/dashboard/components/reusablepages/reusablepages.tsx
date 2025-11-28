@@ -92,11 +92,11 @@ const HomePage: Component = () => {
       <div class="max-w-7xl mx-auto">
         <div class="bg-white  shadow-sm overflow-hidden">
           <div class="grid grid-cols-12  border-b border-gray-200">
-            <div class="col-span-1 px-4 py-3 text-left text-sm font-medium text-gray-700  border-gray-200"></div>
-            <div class="col-span-3 px-4 py-3 text-left text-big font-medium text-gray-700  border-gray-200">
+            <div class="col-span-1 px-4 py-3 text-left text-sm font-bold italic text-gray-700  border-gray-200"></div>
+            <div class="col-span-3 px-4 py-3 text-left text-big font-bold italic text-gray-700  border-gray-200">
               Name
             </div>
-            <div class="col-span-8 px-4 py-3 text-left text-bold font-medium text-gray-700">
+            <div class="col-span-8 px-4 py-3 text-left text-big font-bold italic text-gray-700">
               Detail
             </div>
           </div>
@@ -108,7 +108,7 @@ const HomePage: Component = () => {
                   {item.id}
                 </div>
 
-                <div class="col-span-3 px-4 py-4 text-sm text-gray-900  border-gray-200">
+                <div class="col-span-3 px-4 py-4 text-sm text-gray-900  border-gray-200 ">
                   {item.name}
                 </div>
 
