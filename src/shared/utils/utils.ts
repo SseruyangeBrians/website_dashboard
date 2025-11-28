@@ -1,0 +1,21 @@
+
+export const navigationLinks = [
+    { name: "Home Page", href: "/" },
+    { name: "About Us", href: "/about-us" },
+    { name: "Contact Us", href: "/contact-us" },
+    { name: "Blogs", href: "/blogs" },
+    { name: "Team Members", href: "/team-members" },
+    { name: "Careers Page", href: "/careers-page" },
+    { name: "Profiles", href: "profiles" },
+    { name: "Background images", href: "/background-images" },
+    { name: "Partner logo", href: "/partner-logo" },
+    { name: "Story line", href: "/story-line" },
+    { name: "Services", href: "/services" },
+    { name: "Questions", href: "/questions" },
+    { name: "Jobs", href: "/jobs" },
+    { name: "Services Page", href: "/services-page" },
+    { name: "Service Categories", href: "/service-categories" },
+    { name: "Testimonials", href: "/testimonials" },
+    { name: "Team Categories", href: "/team-categories" },
+    { name: "Page Type", href: "/page-type" },
+]
