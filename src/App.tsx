@@ -1,15 +1,18 @@
-import type { Component } from "solid-js";
-import HeroPopup from "././features/dashboard/components/PopUp/PopUp";
+import Layout from "./core/Layout";
+import {Router, Route} from "@solidjs/router";
 
-
-
-const App: Component = () => {
+function App() {
   return (
-    <div class="p-6 min-h-screen bg-gray-100">
-      <h1 class="text-2xl font-bold mb-6">Popup Page</h1>
-    
-      <HeroPopup />
-    </div>
+  <Router root={Layout}>
+    <Route 
+      path="/" 
+      component={() => <div class="text-black">HOME PAGE</div>} 
+    />
+    <Route 
+      path="/about-us" 
+      component={() => <div>About Us page here</div>} 
+    />
+  </Router>
   );
 };
 
