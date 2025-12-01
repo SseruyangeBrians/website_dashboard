@@ -1,10 +1,10 @@
-import { type Component, createSignal,onMount } from "solid-js";
-import HeroPopup from "../PopUp/PopUp";
-import PrimaryButton from "../../../../shared/components/PrimaryButton";
-import TextArea from "../../../../shared/components/TextArea/TextArea";
-import TextInput from "../../../../shared/components/TextInput/TextInput";
-import Label from "../../../../shared/components/Label/Label";
-import UploadBox from "../../../../shared/components/Upload/Upload";
+import { type Component, createSignal, onMount } from "solid-js";
+import HeroPopup from "../../../features/dashboard/components/PopUp/PopUp";
+import PrimaryButton from "../PrimaryButton";
+import TextArea from "../TextArea/TextArea";
+import TextInput from "../TextInput/TextInput";
+import Label from "../Label/Label";
+import UploadBox from "../Upload/Upload";
 import Quill from "quill";
 
 interface TestimonialItem {
@@ -67,9 +67,9 @@ const Testimonials: Component = () => {
           [{ color: [] }, { background: [] }],
           [{ list: "ordered" }, { list: "bullet" }],
           [{ align: [] }],
-          ["link", "image"]
-        ]
-      }
+          ["link", "image"],
+        ],
+      },
     });
   });
 
@@ -106,7 +106,6 @@ const Testimonials: Component = () => {
 
   return (
     <div class="min-h-screen bg-gray-50 p-6">
-
       <div class="max-w-7xl mx-auto">
         <div class="w-full flex justify-end mb-3">
           <PrimaryButton
@@ -115,48 +114,48 @@ const Testimonials: Component = () => {
             class="text-red-600 hover:text-red-800 text-xs font-medium underline"
           />
         </div>
-      <HeroPopup 
-        open={openPopup} 
-        setOpen={setOpenPopup}
-        children={<div class="modal-box w-11/12 max-w-1xl bg-white p-6 rounded-xl">
-          <div class="overflow-y-auto max-h-[50vh] pr-1">
-            <div class="mb-6">
-              <Label text="Testimonial Title" />
-              <TextInput placeholder="Innovative IT Solutions for the Modern Business" />
+        <HeroPopup
+          open={openPopup}
+          setOpen={setOpenPopup}
+          children={
+            <div class="modal-box w-11/12 max-w-1xl bg-white p-6 rounded-xl">
+              <div class="overflow-y-auto max-h-[50vh] pr-1">
+                <div class="mb-6">
+                  <Label text="Testimonial Title" />
+                  <TextInput placeholder="Innovative IT Solutions for the Modern Business" />
+                </div>
+
+                <div class="mb-6">
+                  <Label text="Testimonial Description" />
+                  <TextArea />
+                </div>
+
+                <div class="mb-6">
+                  <Label text="Personal Title" />
+                  <TextInput placeholder="Innovative IT Solutions for the Modern Business" />
+                </div>
+
+                <div class="mb-6">
+                  <Label text="Personal Description" />
+                  <TextArea />
+                </div>
+
+                <div class="mt-6">
+                  <Label text="Picture" />
+                  <UploadBox
+                    id="hero-logo"
+                    label="Add Logo"
+                    onUpload={(file) => console.log(file)}
+                  />
+                </div>
+
+                <div class="modal-action mt-6">
+                  <button class="btn text-black px-8 bg-primary">Save</button>
+                </div>
+              </div>
             </div>
-
-            <div class="mb-6">
-              <Label text="Testimonial Description" />
-              <TextArea />
-            </div>
-
-              <div class="mb-6">
-              <Label text="Personal Title" />
-              <TextInput placeholder="Innovative IT Solutions for the Modern Business" />
-            </div>
-
-            <div class="mb-6">
-              <Label text="Personal Description" />
-              <TextArea />
-            </div>
-
-            <div class="mt-6">
-              <Label text="Picture" />
-              <UploadBox
-                id="hero-logo"
-                label="Add Logo"
-                onUpload={(file) => console.log(file)}
-              />
-            </div>
-
-            <div class="modal-action mt-6">
-              <button class="btn text-black px-8 bg-primary">Save</button>  
-          </div>
-                    
-
-        </div>
-        </div>}
-      />
+          }
+        />
         <div class="bg-white  shadow-sm overflow-hidden">
           <div class="grid grid-cols-12 border-b border-gray-200">
             <div class="col-span-1 px-4 py-3 text-left text-sm font-bold italic text-gray-600"></div>
@@ -179,7 +178,6 @@ const Testimonials: Component = () => {
           </div>
 
           <div class="divide-y divide-gray-200">
-
             {testimonials().map((testimonial) => (
               <div class="grid grid-cols-12 hover:bg-gray-50 transition-colors duration-150">
                 <div class="col-span-1 px-4 py-4 text-sm text-gray-900 font-medium">
