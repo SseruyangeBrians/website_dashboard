@@ -3,7 +3,7 @@ import { Router, Route } from "@solidjs/router";
 
 import Testimonials from "./shared/components/reusabletable2/Testimonial";
 import HomePage from "./features/home_page/HomePage";
-import AboutUs from "./features/dashboard/pages/aboutUs/AboutUs";
+import AboutUs from "./features/aboutUs/AboutUs";
 
 function App() {
   return (
