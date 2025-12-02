@@ -9,7 +9,12 @@ const ContactPage = () => {
       </div>
       <HydeTable
         headerElements={[" ", "Name", "Details"]}
-        bodyElements={[["1", "Hero Title", "Contact Us"]]}
+        bodyElements={[
+          ["1", "Hero Title", ""],
+          ["2", "Hero Description", ""],
+          ["3", "Section One Title"],
+          ["4", "Section one Description"],
+        ]}
       />
     </div>
   );
