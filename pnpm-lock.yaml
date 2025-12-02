@@ -14,15 +14,18 @@ importers:
       '@tailwindcss/vite':
         specifier: ^4.1.17
         version: 4.1.17(vite@6.4.1(jiti@2.6.1)(lightningcss@1.30.2))
+      '@tanstack/solid-query':
+        specifier: ^5.90.14
+        version: 5.90.14(solid-js@1.9.10)
       daisyui:
         specifier: ^5.5.5
         version: 5.5.5
-      quill:
-        specifier: ^1.3.7
-        version: 1.3.7
       lucide-solid:
         specifier: ^0.555.0
         version: 0.555.0(solid-js@1.9.10)
+      quill:
+        specifier: ^1.3.7
+        version: 1.3.7
       solid-js:
         specifier: ^1.9.5
         version: 1.9.10
@@ -502,6 +505,14 @@ packages:
     resolution: {integrity: sha512-4+9w8ZHOiGnpcGI6z1TVVfWaX/koK7fKeSYF3qlYg2xpBtbteP2ddBxiarL+HVgfSJGeK5RIxRQmKm4rTJJAwA==}
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7
+
+  '@tanstack/query-core@5.90.11':
+    resolution: {integrity: sha512-f9z/nXhCgWDF4lHqgIE30jxLe4sYv15QodfdPDKYAk7nAEjNcndy4dHz3ezhdUaR23BpWa4I2EH4/DZ0//Uf8A==}
+
+  '@tanstack/solid-query@5.90.14':
+    resolution: {integrity: sha512-e/TP+92mOFoQtInffcYKvAExgbQoBSDrarKnGwnindQBItp0ne1VdIg88K2U8rNwwM/wdj15V5azpXIkZkNQDw==}
+    peerDependencies:
+      solid-js: ^1.6.0
 
   '@types/babel__core@7.20.5':
     resolution: {integrity: sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==}
@@ -1351,6 +1362,13 @@ snapshots:
       '@tailwindcss/oxide': 4.1.17
       tailwindcss: 4.1.17
       vite: 6.4.1(jiti@2.6.1)(lightningcss@1.30.2)
+
+  '@tanstack/query-core@5.90.11': {}
+
+  '@tanstack/solid-query@5.90.14(solid-js@1.9.10)':
+    dependencies:
+      '@tanstack/query-core': 5.90.11
+      solid-js: 1.9.10
 
   '@types/babel__core@7.20.5':
     dependencies:
