@@ -2,7 +2,11 @@ import { render } from "solid-js/web";
 // @ts-ignore: allow side-effect css import
 import "./index.css";
 import App from "./App.tsx";
+import { QueryClient, QueryClientProvider } from "@tanstack/solid-query";
+
+
+const queryClient = new QueryClient();
 
 const root = document.getElementById("root");
 
-render(() => <App />, root!);
+render(() => <QueryClientProvider client={queryClient}><App /></QueryClientProvider>, root!);
