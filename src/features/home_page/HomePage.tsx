@@ -46,6 +46,18 @@ const HomePage = () => {
                     bodyElements={[
                         ["1", "Hero Title", homePageQuery.data.data[0].hero_title],
                         ["2", "Hero Description", homePageQuery.data.data[0].hero_description.h1],
+                        ["3", "Section One Title", homePageQuery.data.data[0].section_one_title],
+                        ["4", "Section One Description", homePageQuery.data.data[0].section_one_description.p],
+                        ["5", "Section Two Title", homePageQuery.data.data[0].section_two_title],
+                        ["6", "Section Two Description", homePageQuery.data.data[0].section_two_description.p],
+                        ["7", "Section Three Title", homePageQuery.data.data[0].section_three_title],
+                        ["8", "Section Three Description", homePageQuery.data.data[0].section_three_description.p],
+                        ["9", "Section Four Title", homePageQuery.data.data[0].section_four_title],
+                        ["10", "Section Four Description", homePageQuery.data.data[0].section_four_description.p],
+                        ["11", "Section Five Title", homePageQuery.data.data[0].section_five_title],
+                        ["12", "Section Five Description", homePageQuery.data.data[0].section_five_description.p],
+                        ["13", "Section Six Title", homePageQuery.data.data[0].section_six_title],
+                        ["14", "Section Six Description", homePageQuery.data.data[0].section_six_description.p],
                     ]}
                 />
             </Show>
