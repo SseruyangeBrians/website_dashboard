@@ -1,4 +1,4 @@
-import { logo } from "../assets";
+  import { logo } from "../assets";
 import PrimaryButton from "../shared/components/PrimaryButton";
 import { House } from "lucide-solid";
 import { navigationLinks } from "../shared/utils/utils";
@@ -29,7 +29,7 @@ const Layout = (props: any) => {
         <div class="h-auto w-full bg-white py-2 flex justify-center items-center border-b border-gray-200 border-b-1">
           <h3 class="font-bold">DASHBOARD</h3>
         </div>
-        <div class="w-full h-[100px] p-4 flex flex-wrap gap-3">
+        <div class="w-full h-[100px] py-2 px-2 flex flex-wrap gap-3">
           {navigationLinks.map((link) => {
             return (
               <A

@@ -1,7 +1,8 @@
 import Layout from "./core/Layout";
 import { Router, Route } from "@solidjs/router";
-import HomePage from "./shared/reusablepages/HomePage";
+
 import Testimonials from "./shared/components/reusabletable2/Testimonial";
+import HomePage from "./features/home_page/HomePage";
 import AboutUs from "./features/dashboard/pages/aboutUs/AboutUs";
 
 function App() {
