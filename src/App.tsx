@@ -3,6 +3,7 @@ import { Router, Route } from "@solidjs/router";
 
 import Testimonials from "./shared/components/reusabletable2/Testimonial";
 import HomePage from "./features/home_page/HomePage";
+import ServicePage from "./features/servicePage/ServicePage";
 import StoryLine from "./features/storyline/StoryLine";
 import TeamPage from "./features/teamPage/TeamPage";
 import BlogPage from "./features/blogPage/BlogPage";
@@ -15,6 +16,7 @@ function App() {
     <Router root={Layout}>
       <Route path="/" component={HomePage} />
       <Route path="/testimonials" component={Testimonials} />
+      <Route path="/servicepage" component={ServicePage} />
       <Route path="/storyline" component={StoryLine} />
       <Route path="/teamPage" component={TeamPage} />
       <Route path="/blogPage" component={BlogPage} />
