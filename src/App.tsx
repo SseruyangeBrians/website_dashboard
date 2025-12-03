@@ -4,6 +4,7 @@ import { Router, Route } from "@solidjs/router";
 import Testimonials from "./shared/components/reusabletable2/Testimonial";
 import HomePage from "./features/home_page/HomePage";
 import ContactPage from "./features/contactPage/ContactPage";
+import CareerPage from "./features/careerPage/CareerPage";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Route path="/" component={HomePage} />
       <Route path="/testimonials" component={Testimonials} />
       <Route path="/contact-us" component={ContactPage} />
+      <Route path="/careerPage" component={CareerPage} />
     </Router>
   );
 }
