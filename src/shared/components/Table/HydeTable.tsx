@@ -6,7 +6,7 @@ interface TableProps{
 
 const HydeTable = (props: TableProps)=> {
     return(
-        <div class="overflow-y-auto h-[400px] w-full " style={{"overflow-y": "scroll", "-ms-overflow-style": "none", "scrollbar-width": "none"}}>
+        <div class="overflow-y-auto flex flex-1 " style={{"overflow-y": "scroll", "-ms-overflow-style": "none", "scrollbar-width": "none"}}>
             <table class="table table-sm">
                 <thead>
                     <tr class="bg-white text-black">
