@@ -1,26 +1,26 @@
-import { createSignal, onMount, Show } from "solid-js";
+import { onMount, createEffect } from "solid-js";
 import Quill from "quill";
 import "quill/dist/quill.snow.css";
 
+interface TextEditorProps {
+  label?: string;
+  value?: string;
+  onChange?: (content: string) => void;
+  placeholder?: string;
+}
 
-
-function TextEditor() {
-  const [isOpen, setIsOpen] = createSignal(true);
-  const [heroTitle, setHeroTitle] = createSignal("");
-  const [heroDescription, setHeroDescription] = createSignal("");
-
+function TextEditor(props: TextEditorProps) {
   let quillEditor: Quill | undefined;
   let editorContainer: HTMLDivElement | undefined;
-  
+  let isUpdating = false;
+
   onMount(() => {
     if (editorContainer) {
       quillEditor = new Quill(editorContainer, {
         theme: "snow",
-        placeholder: "Enter  description...",
+        placeholder: props.placeholder || "Enter description...",
         modules: {
           toolbar: [
-            // [{ font: [] }],
-            // [{ size: ["small", false, "large", "huge"] }],
             ["bold", "italic", "underline"],
             [{ color: [] }, { background: [] }],
             [{ list: "ordered" }, { list: "bullet" }],
@@ -30,39 +30,46 @@ function TextEditor() {
           ],
         },
       });
+
       quillEditor.on("text-change", () => {
-        if (quillEditor) {
-          setHeroDescription(JSON.stringify(quillEditor.getContents()));
+        if (quillEditor && props.onChange && !isUpdating) {
+          const content = quillEditor.getText().trim();
+          props.onChange(content);
         }
       });
     }
   });
-  
-  const handleSave = () => {
-    const data = {
-      heroTitle: heroTitle(),
-      heroDescription: quillEditor
-        ? JSON.stringify(quillEditor.getContents())
-        : "{}",
-    };
-    console.log("Saving data:", data);
-    setIsOpen(false);
-  };
 
-  const handleDelete = () => {
-    setHeroTitle("");
-    if (quillEditor) {
-      quillEditor.setText("");
+  createEffect(() => {
+    if (quillEditor && props.value !== undefined) {
+      isUpdating = true;
+
+      const currentContent = quillEditor.getText().trim();
+
+      if (currentContent !== props.value) {
+        if (props.value && props.value.trim() !== "") {
+          quillEditor.setText(props.value, "silent");
+        } else {
+          quillEditor.setText("", "silent");
+        }
+      }
+
+      isUpdating = false;
     }
-    console.log("Deleted");
-  };
+  });
 
   return (
-    
-        <div class="bg-white border border-gray-300 rounded-lg">
-            <div ref={editorContainer} class="min-h-[150px]"></div>
-        </div>
-    
+    <div class="w-full mb-4">
+      {props.label && (
+        <label class="block font-semibold mb-2 text-sm text-[#797979]">
+          {props.label}
+        </label>
+      )}
+      <div class="bg-white border-gray-300 rounded">
+        <div ref={editorContainer} class="min-h-[100px]" />
+      </div>
+    </div>
   );
 }
+
 export default TextEditor;
