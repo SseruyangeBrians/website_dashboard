@@ -114,6 +114,44 @@ const HomePage = () => {
 
     }
 
+    const resetForm = () => {
+        if (homePageQuery.data) {
+            setFormData({
+                "hero_title": homePageQuery.data.data[0].hero_title || "",    
+                "hero_description": {
+                    "h1": homePageQuery.data.data[0].hero_description.h1 || "",
+                    "p": homePageQuery.data.data[0].hero_description.p || ""
+                },
+                "section_one_title": homePageQuery.data.data[0].section_one_title || "",
+                "section_one_description": {
+                    "p": homePageQuery.data.data[0].section_one_description.p
+                },
+                "section_two_title": homePageQuery.data.data[0].section_two_title || "",
+                "section_two_description": {
+                    "p": homePageQuery.data.data[0].section_two_description.p || ""
+                },
+                "section_three_title": homePageQuery.data.data[0].section_three_title || "",
+                "section_three_description": {
+                    "p": homePageQuery.data.data[0].section_three_description.p || ""
+                },
+                "section_four_title": homePageQuery.data.data[0].section_four_title || "",
+                "section_four_description": {
+                    "p": homePageQuery.data.data[0].section_four_description.p || ""
+                },
+                "section_five_title": homePageQuery.data.data[0].section_five_title || "",
+                "section_five_description": {
+                    "p": homePageQuery.data.data[0].section_five_description.p || ""
+                },
+                "section_six_title": homePageQuery.data.data[0].section_six_title || "",
+                "section_six_description": {
+                    "p": homePageQuery.data.data[0].section_six_description.p || ""
+                },      
+            })
+        }
+
+        setIsOpen(false);
+    };
+
     return(
         <div class="h-full w-full pt-2 px-4 flex flex-col">
             <Show when={homePageQuery.isLoading}>
@@ -260,7 +298,7 @@ const HomePage = () => {
                                 <PrimaryButton
                                     text="Delete"
                                     type="button"
-                                    onClick={()=>setIsOpen(false)}
+                                    onClick={resetForm}
                                     class="bg-primary text-sm text-white h-[35px] w-[100px] rounded-sm font-bold"
                                 />
                                 <PrimaryButton
