@@ -10,6 +10,7 @@ import BlogPage from "./features/blogPage/BlogPage";
 import ContactPage from "./features/contactPage/ContactPage";
 import CareerPage from "./features/careerPage/CareerPage";
 import AboutUs from "./features/aboutUs/AboutUs";
+import Service from "./features/service/Service";
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
       <Route path="/contact-us" component={ContactPage} />
       <Route path="/careerPage" component={CareerPage} />
       <Route path="/about-us" component={AboutUs} />
+      <Route path="/service" component={Service} />
     </Router>
   );
 }
