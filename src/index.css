@@ -44,17 +44,17 @@ body {
   --color-neutral: #2e2e2e;
   --color-neutral-content: #ffffff;
   --color-secondary-bg: #F5F5F5;
+  --color-success: #16a34a;
+  --color-neutral-gray: #eeeeee;
+  --color-error-content: #ffffff;
 
   /* 
   --color-info: #3b82f6;
   --color-info-content: #ffffff;
-  --color-success: #16a34a;
   --color-success-content: #ffffff;
   --color-warning: #facc15;
   --color-warning-content: #0d0f1b;
   --color-error: #dc2626;
-  --color-error-content: #ffffff;
-  --color-neutral-gray: #eeeeee;
   --color-bkgd-gray: #cbcbcb; */
 }
 
