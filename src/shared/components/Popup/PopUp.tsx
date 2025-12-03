@@ -1,10 +1,5 @@
 import { type Component,onMount } from "solid-js";
 import Quill from "quill";
-// import TextArea from "../../../../shared/components/TextArea/TextArea";
-// import TextInput from "../../../../shared/components/TextInput/TextInput";
-// import Label from "../../../../shared/components/Label/Label";
-// import Dropdown from "../../../../shared/components/Dropdown/Dropdown";
-// import UploadBox from "../../../../shared/components/Upload/Upload";
 
 interface PopupProps {
   open: () => boolean;
@@ -36,7 +31,7 @@ const HeroPopup: Component<PopupProps> = (props) => {
   });
 
   return (
-    <div class={`modal ${props.open() ? "modal-open" : ""}`}>
+    <div class={`modal ${props.open() ? "modal-open" : ""} no-scrollbar`}>
       {props.children}
       <label class="modal-backdrop" onClick={() => props.setOpen(false)}></label>
 
