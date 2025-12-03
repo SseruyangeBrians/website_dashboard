@@ -1,5 +1,5 @@
 import { type Component, createSignal, onMount } from "solid-js";
-import HeroPopup from "../../../features/dashboard/components/PopUp/PopUp";
+import HeroPopup from "../../../shared/components/Popup/PopUp";
 import PrimaryButton from "../PrimaryButton";
 import TextArea from "../TextArea/TextArea";
 import TextInput from "../TextInput/TextInput";
