@@ -95,22 +95,35 @@ const ContactPage = () => {
 
   return (
     <div class="w-full h-full px-8">
-      <div class="flex justify-end">
-          <PrimaryButton
-            text="Edit"
-            onClick={() => setIsOpen(true)}
-            class="text-primary btn btn-sm bg-transparent border-none shadow-none"
-          />
-      </div>
-      <HydeTable
-        headerElements={[" ", "Name", "Details"]}
-        bodyElements={[
-          ["1", "Hero Title", contactUsPageQuery.data.data[0].hero_title],
-          ["2", "Hero Description", contactUsPageQuery.data.data[0].hero_description.h1],
-          ["3", "Section One Title", contactUsPageQuery.data.data[0].section_one_title],
-          ["4", "Section one Description", contactUsPageQuery.data.data[0].section_one_description.p],
-        ]}
-      />
+      <Show when={contactUsPageQuery.isLoading}>
+        <div class="w-full h-full flex justify-center items-start pt-40">
+          <p>Loading...</p>
+        </div>
+      </Show>
+
+      <Show when={contactUsPageQuery.isError}>
+        <div class="w-full h-full flex justify-center items-start pt-40">
+          <p>An error occurred. Try Reloading page.</p>
+        </div>
+      </Show>
+      <Show when={contactUsPageQuery.isSuccess}>
+        <div class="flex justify-end">
+            <PrimaryButton
+              text="Edit"
+              onClick={() => setIsOpen(true)}
+              class="text-primary btn btn-sm bg-transparent border-none shadow-none"
+            />
+        </div>
+        <HydeTable
+          headerElements={[" ", "Name", "Details"]}
+          bodyElements={[
+            ["1", "Hero Title", contactUsPageQuery.data.data[0].hero_title],
+            ["2", "Hero Description", contactUsPageQuery.data.data[0].hero_description.h1],
+            ["3", "Section One Title", contactUsPageQuery.data.data[0].section_one_title],
+            ["4", "Section one Description", contactUsPageQuery.data.data[0].section_one_description.p],
+          ]}
+        />
+      </Show>
 
       <HeroPopup 
           open={isOpen} 
