@@ -3,10 +3,9 @@ import PrimaryButton from "../shared/components/PrimaryButton";
 import { House } from "lucide-solid";
 import { navigationLinks } from "../shared/utils/utils";
 import { useLocation, A } from "@solidjs/router";
-import { createSignal, onMount, Switch, Match } from "solid-js";
+import { onMount } from "solid-js";
 
 const Layout = (props: any) => {
-  const [activeLink, setActiveLink] = createSignal<string>("");
   const location = useLocation();
 
   onMount(() => {
@@ -25,8 +24,8 @@ const Layout = (props: any) => {
           class="bg-primary w-[220px] flex justify-start items-center gap-2 px-4 py-[8px] rounded text-neutral-content font-bold ml-2 text-xs mt-[30px]"
         />
       </div>
-      <div class="h-full overflow-hidden w-[83%] bg-[#F5F5F5]">
-        <div class="h-auto w-full bg-white py-2 flex justify-center items-center border-b border-gray-200 border-b-1">
+      <div class="h-screen overflow-hidden w-[83%] bg-[#F5F5F5] flex flex-col">
+        <div class="h-[50px] w-full bg-white py-2 flex justify-center items-center border-b border-gray-200 border-b-1">
           <h3 class="font-bold">DASHBOARD</h3>
         </div>
         <div class="w-full h-[100px] py-2 px-2 flex flex-wrap gap-3">
@@ -52,7 +51,7 @@ const Layout = (props: any) => {
             );
           })}
         </div>
-        <div class="h-full w-full overflow-y-auto overflow-x-hidden">
+        <div class="flex-1 w-full overflow-hidden">
           {props.children}
         </div>
       </div>
