@@ -94,7 +94,7 @@ const ContactPage = () => {
   };
 
   return (
-    <div class="w-full h-full px-8">
+    <div class="h-full w-full pt-2 px-6">
       <Show when={contactUsPageQuery.isLoading}>
         <div class="w-full h-full flex justify-center items-start pt-40">
           <p>Loading...</p>
@@ -107,22 +107,22 @@ const ContactPage = () => {
         </div>
       </Show>
       <Show when={contactUsPageQuery.isSuccess}>
-        <div class="flex justify-end">
+        <div class="flex justify-end py-1">
             <PrimaryButton
               text="Edit"
               onClick={() => setIsOpen(true)}
               class="text-primary btn btn-sm bg-transparent border-none shadow-none"
             />
         </div>
-        <HydeTable
-          headerElements={[" ", "Name", "Details"]}
-          bodyElements={[
-            ["1", "Hero Title", contactUsPageQuery.data.data[0].hero_title],
-            ["2", "Hero Description", contactUsPageQuery.data.data[0].hero_description.h1],
-            ["3", "Section One Title", contactUsPageQuery.data.data[0].section_one_title],
-            ["4", "Section one Description", contactUsPageQuery.data.data[0].section_one_description.p],
-          ]}
-        />
+          <HydeTable
+            headerElements={[" ", "Name", "Details"]}
+            bodyElements={[
+              ["1", "Hero Title", contactUsPageQuery.data.data[0].hero_title],
+              ["2", "Hero Description", contactUsPageQuery.data.data[0].hero_description.h1],
+              ["3", "Section One Title", contactUsPageQuery.data.data[0].section_one_title],
+              ["4", "Section one Description", contactUsPageQuery.data.data[0].section_one_description.p],
+            ]}
+          />
       </Show>
 
       <HeroPopup 
