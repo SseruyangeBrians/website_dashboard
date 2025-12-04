@@ -94,7 +94,7 @@ const BlogPage = () => {
   };
 
   return (
-    <div class="w-full h-full px-8">
+    <div class="h-full w-full pt-2 px-6">
       <Show when={blogPageQuery.isLoading}>
         <div class="w-full h-full flex justify-center items-start pt-40">
           <p>Loading...</p>
