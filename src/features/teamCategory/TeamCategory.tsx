@@ -8,12 +8,11 @@ const TeamCategory = () => {
         <PrimaryButton text="Edit" onClick={() => {}} class="text-primary" />
       </div>
       <HydeTable
-        headerElements={["Id ", "Page"]}
+        headerElements={["Id ", "Name"]}
         bodyElements={[
-          ["1", "Home Page"],
-          ["2", "Design Page"],
-          ["3", "Care"],
-          ["4", "https://Image.com.jpg"],
+          ["1", "Design"],
+          ["2", "Network"],
+          ["3", "Development"],
         ]}
       />
     </div>
