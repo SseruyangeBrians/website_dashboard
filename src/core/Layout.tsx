@@ -3,10 +3,9 @@ import PrimaryButton from "../shared/components/PrimaryButton";
 import { House } from "lucide-solid";
 import { navigationLinks } from "../shared/utils/utils";
 import { useLocation, A } from "@solidjs/router";
-import { createSignal, onMount, Switch, Match } from "solid-js";
+import { onMount } from "solid-js";
 
 const Layout = (props: any) => {
-  const [activeLink, setActiveLink] = createSignal<string>("");
   const location = useLocation();
 
   onMount(() => {
@@ -16,17 +15,17 @@ const Layout = (props: any) => {
 
   return (
     <div class="w-full h-screen overflow-x-auto flex p-0">
-      <div class="h-full w-[18%] border-r border-gray-200 border-r-1 py-[30px] px-1 bg-white">
+      <div class="h-full flex-[0.18] bg-white border-r border-gray-200 py-[30px] px-1">
         <img src={logo} alt="" />
         <PrimaryButton
           startIcon={<House />}
           onClick={() => {}}
           text="Dashboard"
-          class="bg-primary w-[220px] flex justify-start items-center gap-2 px-4 py-[8px] rounded text-neutral-content font-bold ml-2 text-xs mt-[30px]"
+          class="bg-primary w-[90%] flex justify-start items-center gap-2 px-4 py-2 rounded text-neutral-content font-bold ml-2 text-xs mt-[30px]"
         />
       </div>
-      <div class="h-full overflow-hidden w-[83%] bg-[#F5F5F5]">
-        <div class="h-auto w-full bg-white py-2 flex justify-center items-center border-b border-gray-200 border-b-1">
+      <div class="h-full flex-[0.82] bg-[#F5F5F5] flex flex-col overflow-hidden">
+        <div class="h-[50px] w-full bg-white py-2 flex justify-center items-center border-b border-gray-200">
           <h3 class="font-bold">DASHBOARD</h3>
         </div>
         <div class="w-full h-[100px] py-2 px-2 flex flex-wrap gap-3">
@@ -34,7 +33,7 @@ const Layout = (props: any) => {
             return (
               <A
                 href={link.href}
-                class={`w-auto h-auto rounded flex justify-center items-center py-1 px-1 border cursor-pointer
+                class={`rounded flex justify-center items-center py-1 px-1 border cursor-pointer
                                     hover:text-primary hover:border-primary ${
                                       location.pathname === link.href
                                         ? "bg-primary border-none text-white"
@@ -52,7 +51,7 @@ const Layout = (props: any) => {
             );
           })}
         </div>
-        <div class="h-full w-full overflow-y-auto overflow-x-hidden">
+        <div class="flex-1 w-full overflow-hidden">
           {props.children}
         </div>
       </div>

@@ -77,7 +77,7 @@ body {
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--color-secondary) var(--color-secondary);
+  scrollbar-color: white;
 }
 
 @font-face {

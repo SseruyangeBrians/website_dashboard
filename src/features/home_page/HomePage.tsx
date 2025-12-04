@@ -114,8 +114,46 @@ const HomePage = () => {
 
     }
 
+    const resetForm = () => {
+        if (homePageQuery.data) {
+            setFormData({
+                "hero_title": homePageQuery.data.data[0].hero_title || "",    
+                "hero_description": {
+                    "h1": homePageQuery.data.data[0].hero_description.h1 || "",
+                    "p": homePageQuery.data.data[0].hero_description.p || ""
+                },
+                "section_one_title": homePageQuery.data.data[0].section_one_title || "",
+                "section_one_description": {
+                    "p": homePageQuery.data.data[0].section_one_description.p
+                },
+                "section_two_title": homePageQuery.data.data[0].section_two_title || "",
+                "section_two_description": {
+                    "p": homePageQuery.data.data[0].section_two_description.p || ""
+                },
+                "section_three_title": homePageQuery.data.data[0].section_three_title || "",
+                "section_three_description": {
+                    "p": homePageQuery.data.data[0].section_three_description.p || ""
+                },
+                "section_four_title": homePageQuery.data.data[0].section_four_title || "",
+                "section_four_description": {
+                    "p": homePageQuery.data.data[0].section_four_description.p || ""
+                },
+                "section_five_title": homePageQuery.data.data[0].section_five_title || "",
+                "section_five_description": {
+                    "p": homePageQuery.data.data[0].section_five_description.p || ""
+                },
+                "section_six_title": homePageQuery.data.data[0].section_six_title || "",
+                "section_six_description": {
+                    "p": homePageQuery.data.data[0].section_six_description.p || ""
+                },      
+            })
+        }
+
+        setIsOpen(false);
+    };
+
     return(
-        <div class="h-full w-full pt-2 px-6">
+        <div class="h-full w-full pt-2 px-4 flex flex-col">
             <Show when={homePageQuery.isLoading}>
                 <div class="w-full h-full flex justify-center items-start pt-40">
                     <p>Loading...</p>
@@ -136,25 +174,27 @@ const HomePage = () => {
                         class="text-primary btn btn-sm bg-transparent border-none shadow-none"
                     />
                 </div>
-                <HydeTable
-                    headerElements={[" ", "Name", "Detail"]}
-                    bodyElements={[
-                        ["1", "Hero Title", homePageQuery.data.data[0].hero_title],
-                        ["2", "Hero Description", homePageQuery.data.data[0].hero_description.h1],
-                        ["3", "Section One Title", homePageQuery.data.data[0].section_one_title],
-                        ["4", "Section One Description", homePageQuery.data.data[0].section_one_description.p],
-                        ["5", "Section Two Title", homePageQuery.data.data[0].section_two_title],
-                        ["6", "Section Two Description", homePageQuery.data.data[0].section_two_description.p],
-                        ["7", "Section Three Title", homePageQuery.data.data[0].section_three_title],
-                        ["8", "Section Three Description", homePageQuery.data.data[0].section_three_description.p],
-                        ["9", "Section Four Title", homePageQuery.data.data[0].section_four_title],
-                        ["10", "Section Four Description", homePageQuery.data.data[0].section_four_description.p],
-                        ["11", "Section Five Title", homePageQuery.data.data[0].section_five_title],
-                        ["12", "Section Five Description", homePageQuery.data.data[0].section_five_description.p],
-                        ["13", "Section Six Title", homePageQuery.data.data[0].section_six_title],
-                        ["14", "Section Six Description", homePageQuery.data.data[0].section_six_description.p],
-                    ]}
-                />
+                <div class="overflow-y-auto h-full w-full flex flex-1 p-2">
+                    <HydeTable
+                        headerElements={[" ", "Name", "Detail"]}
+                        bodyElements={[
+                            ["1", "Hero Title", homePageQuery.data.data[0].hero_title],
+                            ["2", "Hero Description", homePageQuery.data.data[0].hero_description.h1],
+                            ["3", "Section One Title", homePageQuery.data.data[0].section_one_title],
+                            ["4", "Section One Description", homePageQuery.data.data[0].section_one_description.p],
+                            ["5", "Section Two Title", homePageQuery.data.data[0].section_two_title],
+                            ["6", "Section Two Description", homePageQuery.data.data[0].section_two_description.p],
+                            ["7", "Section Three Title", homePageQuery.data.data[0].section_three_title],
+                            ["8", "Section Three Description", homePageQuery.data.data[0].section_three_description.p],
+                            ["9", "Section Four Title", homePageQuery.data.data[0].section_four_title],
+                            ["10", "Section Four Description", homePageQuery.data.data[0].section_four_description.p],
+                            ["11", "Section Five Title", homePageQuery.data.data[0].section_five_title],
+                            ["12", "Section Five Description", homePageQuery.data.data[0].section_five_description.p],
+                            ["13", "Section Six Title", homePageQuery.data.data[0].section_six_title],
+                            ["14", "Section Six Description", homePageQuery.data.data[0].section_six_description.p],
+                        ]}
+                    />
+                </div>
             </Show>
 
             <HeroPopup 
@@ -258,7 +298,7 @@ const HomePage = () => {
                                 <PrimaryButton
                                     text="Delete"
                                     type="button"
-                                    onClick={()=>setIsOpen(false)}
+                                    onClick={resetForm}
                                     class="bg-primary text-sm text-white h-[35px] w-[100px] rounded-sm font-bold"
                                 />
                                 <PrimaryButton

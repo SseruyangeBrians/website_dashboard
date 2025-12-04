@@ -19,8 +19,8 @@ function App() {
       <Route path="/testimonials" component={Testimonials} />
       <Route path="/servicepage" component={ServicePage} />
       <Route path="/storyline" component={StoryLine} />
-      <Route path="/teamPage" component={TeamPage} />
-      <Route path="/blogPage" component={BlogPage} />
+      <Route path="/team" component={TeamPage} />
+      <Route path="/blog" component={BlogPage} />
       <Route path="/contact-us" component={ContactPage} />
       <Route path="/careerPage" component={CareerPage} />
       <Route path="/about-us" component={AboutUs} />
