@@ -41,7 +41,7 @@ const HomePage = () => {
         "section_three_description": {
             "p": ""
         },
-        "section_four_title": "",
+        "section_four_title": "",   
         "section_four_description": {
             "p": ""
         },
@@ -172,7 +172,7 @@ const HomePage = () => {
                         text="Edit"
                         onClick={() => setIsOpen(true)}
                         class="text-primary btn btn-sm bg-transparent border-none shadow-none"
-                    />
+                        />
                 </div>
                 <div class="overflow-y-auto h-full w-full flex flex-1 p-2">
                     <HydeTable

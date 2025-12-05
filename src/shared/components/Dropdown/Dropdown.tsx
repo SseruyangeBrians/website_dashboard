@@ -19,10 +19,10 @@ export default function Dropdown(props: DropdownProps) {
   return (
     <div class="relative">
       <div
-        class="border border-gray-300 rounded-lg w-full p-3 bg-white cursor-pointer flex justify-between items-center"
+        class="border border-gray-300 rounded-lg w-full p-1 bg-white cursor-pointer flex justify-between items-center"
         onClick={() => setOpen(!open())}
       >
-        <span class="text-gray-700">
+        <span class="text-gray-700 text-sm">
           {selected() || props.placeholder}
         </span>
 
@@ -36,7 +36,7 @@ export default function Dropdown(props: DropdownProps) {
           <For each={props.options}>
             {(option) => (
               <div
-                class="py-2 font-semibold text-gray-700 cursor-pointer hover:bg-gray-100 rounded-md"
+                class="py-2 font-semibold text-gray-700 cursor-pointer hover:bg-gray-100 rounded-md text-sm"
                 onClick={() => choose(option)}
               >
                 {option}
