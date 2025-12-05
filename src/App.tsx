@@ -11,6 +11,7 @@ import ContactPage from "./features/contactPage/ContactPage";
 import CareerPage from "./features/careerPage/CareerPage";
 import AboutUs from "./features/aboutUs/AboutUs";
 import Service from "./features/service/Service";
+import TeamCategory from "./features/teamCategory/TeamCategory";
 import PageType from "./features/pageType/PageType";
 import Jobs from "./features/jobs/Jobs";
 import Questions from "./features/questions/Questions";
@@ -31,6 +32,7 @@ function App() {
       <Route path="/careerPage" component={CareerPage} />
       <Route path="/about-us" component={AboutUs} />
       <Route path="/service" component={Service} />
+      <Route path="/teamCategory" component={TeamCategory} />
       <Route path="/pagetype" component={PageType} />
       <Route path="/jobs" component={Jobs} />
       <Route path="/quuestions" component={Questions} />
