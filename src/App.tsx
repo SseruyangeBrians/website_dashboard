@@ -12,6 +12,11 @@ import CareerPage from "./features/careerPage/CareerPage";
 import AboutUs from "./features/aboutUs/AboutUs";
 import Service from "./features/service/Service";
 import PageType from "./features/pageType/PageType";
+import Jobs from "./features/jobs/Jobs";
+import Questions from "./features/questions/Questions";
+import PartnerLogo from "./features/partnerLogo/PartnerLogo";
+import BackgroundImages from "./features/backgroundImages/BackgroundImages";
+import Profile from "./features/profile/Profile";
 
 function App() {
   return (
@@ -27,6 +32,11 @@ function App() {
       <Route path="/about-us" component={AboutUs} />
       <Route path="/service" component={Service} />
       <Route path="/pagetype" component={PageType} />
+      <Route path="/jobs" component={Jobs} />
+      <Route path="/quuestions" component={Questions} />
+      <Route path="/partnerLogo" component={PartnerLogo} />
+      <Route path="/BackgroundImages" component={BackgroundImages} />
+      <Route path="/profile" component={Profile} />
     </Router>
   );
 }
