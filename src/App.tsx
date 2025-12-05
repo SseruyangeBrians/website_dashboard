@@ -12,6 +12,8 @@ import CareerPage from "./features/careerPage/CareerPage";
 import AboutUs from "./features/aboutUs/AboutUs";
 import Service from "./features/service/Service";
 import PartnerLogo from "./features/partnerLogo/PartnerLogo";
+import BackgroundImages from "./features/backgroundImages/BackgroundImages";
+import Profile from "./features/profile/Profile";
 
 function App() {
   return (
@@ -27,6 +29,8 @@ function App() {
       <Route path="/about-us" component={AboutUs} />
       <Route path="/service" component={Service} />
       <Route path="/partnerLogo" component={PartnerLogo} />
+      <Route path="/BackgroundImages" component={BackgroundImages} />
+      <Route path="/profile" component={Profile} />
     </Router>
   );
 }
