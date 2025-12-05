@@ -11,7 +11,7 @@ const Service = () => {
         headerElements={["Hero title ", "Hero description", "Category"]}
         bodyElements={[
           ["1", "Software development", "Frontend development", ""],
-          ["2", "Network solutions...", "We build tailored network...", ""],
+          ["2", "Network solutions...", "We build tailored networ...", ""],
         ]}
       />
     </div>

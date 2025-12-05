@@ -16,6 +16,13 @@ import { useQuery } from "@tanstack/solid-query";
 import type { TeamCategoryModel } from "./types/types";
 import { createEffect, useContext } from "solid-js";
 import { TeamCategoryContext, TeamCategoryProvider } from "./providers/TeamCategoryContext";
+import TeamCategory from "./features/teamCategory/TeamCategory";
+import PageType from "./features/pageType/PageType";
+import Jobs from "./features/jobs/Jobs";
+import Questions from "./features/questions/Questions";
+import PartnerLogo from "./features/partnerLogo/PartnerLogo";
+import BackgroundImages from "./features/backgroundImages/BackgroundImages";
+import Profile from "./features/profile/Profile";
 
 function App() {
   const categoryCTX = useContext(TeamCategoryContext);
@@ -51,6 +58,13 @@ function App() {
         <Route path="/careerPage" component={CareerPage} />
         <Route path="/about-us" component={AboutUs} />
         <Route path="/service" component={Service} />
+        <Route path="/teamCategory" component={TeamCategory} />
+        <Route path="/pagetype" component={PageType} />
+        <Route path="/jobs" component={Jobs} />
+        <Route path="/quuestions" component={Questions} />
+        <Route path="/partnerLogo" component={PartnerLogo} />
+        <Route path="/BackgroundImages" component={BackgroundImages} />
+        <Route path="/profile" component={Profile} />
       </Router>
     </TeamCategoryProvider>
   );
